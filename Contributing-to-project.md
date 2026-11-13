@@ -10,7 +10,7 @@ Best pull requests are which resolve bugs and provide decompilation fixes, as we
 2. Go to `src_rebuild` folder and run `gen_vc2022.bat`
 3. Open `src_rebuild/build/OpenDriver1.sln`. Visual Studio 2022 will start
 3. Select `Release` configuration and press Ctrl+B or F7 to build entire solution.
-```
+
 # CI/CD builds
 
 Project is configured to use [AppVeyor](https://www.appveyor.com/). Be sure to check [configuration file](https://github.com/OpenDriver2/REDRIVER/blob/master/appveyor.yml) and [build scripts](https://github.com/OpenDriver2/REDRIVER/tree/master/.appveyor) for your fork.
